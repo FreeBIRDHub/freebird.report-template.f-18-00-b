@@ -1,0 +1,3 @@
+MAINTENANCE_AGENCY_ID,TABLE_ID,NAME,CODE,DESCRIPTION,HAS_OPEN_COLUMNS,HAS_OPEN_ROWS,HAS_OPEN_SHEETS,VALID_FROM,VALID_TO
+FREEBIRD,F_18.00.b,Information on performing and non-performing exposures (II),F_18.00.b,Information on performing and non-performing exposures (II),False,False,False,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.b.dp,Data points Information on performing and non performing exposures,F_18.00.b.dp,Data points Information on performing and non performing exposures,False,False,False,2026-03-01,9999-12-31
